@@ -1,0 +1,18 @@
+﻿{
+  "Version": "1.0",
+  "Metadata": [
+    {
+      "ApplicationType": "Chrome",
+      "ExecutablePath": {
+        "Value": "chrome.exe",
+        "IsExpression": false
+      },
+      "Url": {
+        "Value": "\"file:///C:/Users/Vinaya/OneDrive%20-%20STEP%20Onestepahead%20LLP%20(1)/Documents/uipath/Module6_UIAutomation_Notepad/web/index.html\"",
+        "IsExpression": false
+      },
+      "Arguments": null,
+      "Version": null
+    }
+  ]
+}

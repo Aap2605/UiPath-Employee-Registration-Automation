@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Primary Skill",
+  "Type": "Element",
+  "TaxonomyType": "Input",
+  "Id": "wjKkeCT2j0aDjtIxbXF16A",
+  "Reference": "5_X8_aplbkO4_YN9_iPlyw/wjKkeCT2j0aDjtIxbXF16A",
+  "ParentRef": "5_X8_aplbkO4_YN9_iPlyw/C3_tEssCYUme9gMdfyZsWA",
+  "Created": "2026-12-22T11:10:32.4495305Z",
+  "Updated": "2026-12-22T11:10:32.4495305Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.10.10.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.10.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

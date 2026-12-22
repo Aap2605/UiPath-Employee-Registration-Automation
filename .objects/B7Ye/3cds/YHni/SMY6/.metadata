@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Company Name(1)",
+  "Type": "Element",
+  "TaxonomyType": "Input",
+  "Id": "SMY6LfK800asvkniiw2_dw",
+  "Reference": "5_X8_aplbkO4_YN9_iPlyw/SMY6LfK800asvkniiw2_dw",
+  "ParentRef": "5_X8_aplbkO4_YN9_iPlyw/YHnilHrIiE2FIuZ3Eyf_-g",
+  "Created": "2026-12-22T09:28:25.6131329Z",
+  "Updated": "2026-12-22T09:28:25.6131329Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.10.10.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.10.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}
